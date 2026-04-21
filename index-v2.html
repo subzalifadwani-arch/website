@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SAF.Solutions — Growth Operator. We turn content into compounding revenue engines for founders and premium brands." />
+  <title>SAF.Solutions — Growth Operator</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style-v2.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">SAF<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="services-v2.html">Services</a></li>
+        <li><a href="cases-v2.html">Case Studies</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <button class="nav-cta-btn" onclick="openCalendly()">Book a Growth Call</button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <ul>
+        <li><a href="#about" onclick="closeMobileNav()">About</a></li>
+        <li><a href="#results" onclick="closeMobileNav()">Results</a></li>
+        <li><a href="#process" onclick="closeMobileNav()">System</a></li>
+        <li><a href="#services" onclick="closeMobileNav()">Services</a></li>
+        <li><a href="#faq" onclick="closeMobileNav()">FAQ</a></li>
+      </ul>
+      <button class="btn-primary mobile-cta" onclick="openCalendly(); closeMobileNav()">Book a Growth Call <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="eyebrow">Growth Operator &middot; Not an Agency</div>
+        <h1>Turn Your Content Into<br /><span class="red">A Revenue Machine.</span></h1>
+        <p class="hero-sub">We build compounding growth systems for founders and premium brands. Strategy, content, and execution under one roof. You get the system. You get the results.</p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="openCalendly()">Book a Growth Call <i class="fa-solid fa-arrow-right"></i></button>
+          <a href="#results" class="btn-ghost">See Our Work</a>
+        </div>
+        <div class="hero-trust">
+          <span><i class="fa-solid fa-check"></i> Trusted by 100+ brands globally</span>
+          <span class="trust-dot"></span>
+          <span><i class="fa-solid fa-check"></i> 20M+ views generated</span>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="photo-frame">
+          <img src="dp.jpg" alt="SubzAli Fadwani — SAF.Solutions" />
+          <div class="photo-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROOF BAR
+       ============================================================ -->
+  <a href="cases-v2.html" class="proof-bar" id="proofBar" title="View all case studies">
+    <div class="proof-shimmer"></div>
+    <div class="proof-inner">
+      <div class="proof-item">
+        <div class="proof-icon"><i class="fa-solid fa-eye"></i></div>
+        <div class="proof-num-wrap">
+          <span class="proof-num counter" data-target="20" data-suffix="M+">0</span>
+        </div>
+        <span class="proof-label">Views Generated</span>
+      </div>
+      <div class="proof-divider"></div>
+      <div class="proof-item">
+        <div class="proof-icon"><i class="fa-solid fa-users"></i></div>
+        <div class="proof-num-wrap">
+          <span class="proof-num counter" data-target="500" data-suffix="K+">0</span>
+        </div>
+        <span class="proof-label">Leads Generated</span>
+      </div>
+      <div class="proof-divider"></div>
+      <div class="proof-item">
+        <div class="proof-icon"><i class="fa-solid fa-arrow-trend-up"></i></div>
+        <div class="proof-num-wrap">
+          <span class="proof-num counter" data-target="150" data-suffix="K+">0</span>
+        </div>
+        <span class="proof-label">Followers Built</span>
+      </div>
+      <div class="proof-divider"></div>
+      <div class="proof-item">
+        <div class="proof-icon"><i class="fa-solid fa-briefcase"></i></div>
+        <div class="proof-num-wrap">
+          <span class="proof-num counter" data-target="100" data-suffix="+">0</span>
+        </div>
+        <span class="proof-label">Brands Served</span>
+      </div>
+      <div class="proof-divider"></div>
+      <div class="proof-item">
+        <div class="proof-icon"><i class="fa-solid fa-bolt"></i></div>
+        <div class="proof-num-wrap">
+          <span class="proof-num counter" data-target="300" data-suffix="%+">0</span>
+        </div>
+        <span class="proof-label">Avg. Engagement Growth</span>
+      </div>
+    </div>
+  </a>
+
+  <!-- ============================================================
+       ABOUT
+       ============================================================ -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-photo-col fade-in">
+          <div class="about-photo-wrap">
+            <img src="about-photo.png" alt="SubzAli Fadwani — SAF.Solutions" />
+            <div class="photo-blend-bottom"></div>
+            <div class="photo-blend-top"></div>
+            <div class="photo-blend-left"></div>
+            <div class="photo-blend-right"></div>
+            <div class="photo-tag">5+ Years &middot; 100+ Brands</div>
+          </div>
+        </div>
+        <div class="about-copy fade-in">
+          <span class="eyebrow">Who's Behind This</span>
+          <h2>I Work With You,<br /><span class="red">Not Around You.</span></h2>
+          <p>I'm SubzAli Fadwani, the founder of SAF.Solutions and a growth operator. Not a content manager. For the past 5+ years, I've helped founders, personal brands, podcast hosts, and scaling companies build content systems that generate real business outcomes.</p>
+          <p>I'm not here to fill your content calendar and report vanity metrics. I'm here to build the growth engine your business actually needs. A specialist team sits behind every engagement, executing at the highest level.</p>
+          <p><strong>You always work directly with me. That's the guarantee.</strong></p>
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <i class="fa-solid fa-chess-queen"></i>
+              <span>Systems Thinker</span>
+            </div>
+            <div class="pillar-item">
+              <i class="fa-solid fa-bullseye"></i>
+              <span>Outcome-Focused</span>
+            </div>
+            <div class="pillar-item">
+              <i class="fa-solid fa-bolt"></i>
+              <span>Direct Execution</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       RESULTS — Card Carousel
+       ============================================================ -->
+  <section id="results">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="eyebrow">Results That Speak</span>
+        <h2>Growth Engines<br /><span class="red">We've Built</span></h2>
+        <p class="section-sub">Real outcomes for real businesses. Not vanity metrics.</p>
+      </div>
+    </div>
+
+    <div class="ccc-outer fade-in">
+      <button class="ccc-arrow ccc-prev" id="cccPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="ccc-arrow ccc-next" id="cccNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+      <div class="ccc-viewport">
+        <div class="ccc-track" id="cccTrack">
+
+          <!-- CARD 1 — Safe Life Defense -->
+          <div class="ccc-card">
+            <div class="ccc-logo-row">
+              <img src="https://safelifedefense.com/wp-content/uploads/2023/08/sld-logo.png" alt="Safe Life Defense"
+                   class="ccc-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <span class="ccc-logo-text" style="display:none;">SAFE LIFE DEFENSE</span>
+              <div class="ccc-platforms">
+                <span class="cp cp-instagram"><i class="fa-brands fa-instagram"></i></span>
+                <span class="cp cp-youtube"><i class="fa-brands fa-youtube"></i></span>
+              </div>
+            </div>
+            <div class="ccc-tag">DTC Brand Growth</div>
+            <div class="ccc-name">Safe Life Defense</div>
+            <div class="ccc-result-row">
+              <div class="ccc-big-num">+100K</div>
+              <div class="ccc-big-label">New Instagram Followers</div>
+            </div>
+            <p class="ccc-story">Built a hook-first Reels engine from scratch. 3.01M impressions, 1.2M Reels plays, and 99% of reach from non-followers in 90 days.</p>
+            <div class="ccc-metrics">
+              <span>3.01M Impressions</span>
+              <span>+500% Growth</span>
+              <span>+405% Engagement</span>
+            </div>
+            <a href="cases-v2.html#cs1" class="ccc-link">View Case Study <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- CARD 2 — Blenders Eyewear -->
+          <div class="ccc-card">
+            <div class="ccc-logo-row">
+              <img src="https://cdn.shopify.com/s/files/1/0148/9585/files/Blenders_2023_Logo_1_Primary_Black_8c44da6b-2781-4b8b-9449-ffc39c473c01.svg?v=1764543322" alt="Blenders Eyewear"
+                   class="ccc-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <span class="ccc-logo-text" style="display:none;">BLENDERS EYEWEAR</span>
+              <div class="ccc-platforms">
+                <span class="cp cp-instagram"><i class="fa-brands fa-instagram"></i></span>
+                <span class="cp cp-tiktok"><i class="fa-brands fa-tiktok"></i></span>
+              </div>
+            </div>
+            <div class="ccc-tag">DTC Brand Growth</div>
+            <div class="ccc-name">Blenders Eyewear</div>
+            <div class="ccc-result-row">
+              <div class="ccc-big-num">+150K</div>
+              <div class="ccc-big-label">Combined Followers</div>
+            </div>
+            <p class="ccc-story">Turned inconsistent posts into a compounding follower machine. 250K avg views per Reel, 5x profile visit growth, and a viral UGC loop that keeps running.</p>
+            <div class="ccc-metrics">
+              <span>250K Views/Reel</span>
+              <span>5x Profile Visits</span>
+              <span>5%+ Engagement</span>
+            </div>
+            <a href="cases-v2.html#cs2" class="ccc-link">View Case Study <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- CARD 3 — Dan Pontefract -->
+          <div class="ccc-card">
+            <div class="ccc-logo-row">
+              <img src="https://www.danpontefract.com/wp-content/themes/eclipse-vantage/assets/images/logo.svg"
+                   alt="Dan Pontefract" class="ccc-logo ccc-logo-invert"
+                   onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <span class="ccc-logo-text" style="display:none;">DAN PONTEFRACT</span>
+              <div class="ccc-platforms">
+                <span class="cp cp-linkedin"><i class="fa-brands fa-linkedin"></i></span>
+                <span class="cp cp-youtube"><i class="fa-brands fa-youtube"></i></span>
+              </div>
+            </div>
+            <div class="ccc-tag">LinkedIn Authority</div>
+            <div class="ccc-name">Dan Pontefract</div>
+            <div class="ccc-result-row">
+              <div class="ccc-big-num">300+</div>
+              <div class="ccc-big-label">Engagements Per Post</div>
+            </div>
+            <p class="ccc-story">Built a leadership content architecture that finally matched his real-world authority. Podcast repurposed into 5 to 10 LinkedIn clips per episode.</p>
+            <div class="ccc-quote">"Content that actually sounds like me. That's rare." — Dan Pontefract</div>
+            <a href="cases-v2.html#cs3" class="ccc-link">View Case Study <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- CARD 4 — Amazing Marketing Show -->
+          <div class="ccc-card">
+            <div class="ccc-logo-row">
+              <img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a3/b9/2e/a3b92eca-887f-8044-4cd4-08a4379cd389/mza_17674783488877997099.jpeg/300x300bf.webp"
+                   alt="Amazing Marketing Show" class="ccc-logo ccc-logo-sq"
+                   onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <span class="ccc-logo-text" style="display:none;">AMAZING MARKETING SHOW</span>
+              <div class="ccc-platforms">
+                <span class="cp cp-youtube"><i class="fa-brands fa-youtube"></i></span>
+                <span class="cp cp-instagram"><i class="fa-brands fa-instagram"></i></span>
+                <span class="cp cp-tiktok"><i class="fa-brands fa-tiktok"></i></span>
+              </div>
+            </div>
+            <div class="ccc-tag">Podcast Growth</div>
+            <div class="ccc-name">Amazing Marketing Show</div>
+            <div class="ccc-result-row">
+              <div class="ccc-big-num">350K+</div>
+              <div class="ccc-big-label">Total Cross-Platform Views</div>
+            </div>
+            <p class="ccc-story">One recording turned into a weekly multi-platform machine. 200K YouTube views, 100K TikTok, 50K Instagram from a single repurposing system.</p>
+            <div class="ccc-metrics">
+              <span>200K YouTube</span>
+              <span>100K TikTok</span>
+              <span>4x Listener Growth</span>
+            </div>
+            <a href="cases-v2.html#cs4" class="ccc-link">View Case Study <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- CARD 5 — Futurlift -->
+          <div class="ccc-card">
+            <div class="ccc-logo-row">
+              <img src="https://futurlift.com/wp-content/uploads/2023/12/FuturLift-GHLLogo.jpg"
+                   alt="FuturLift Marketing" class="ccc-logo ccc-logo-sq"
+                   onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <span class="ccc-logo-text" style="display:none;">FUTURLIFT</span>
+              <div class="ccc-platforms">
+                <span class="cp cp-linkedin"><i class="fa-brands fa-linkedin"></i></span>
+                <span class="cp cp-facebook"><i class="fa-brands fa-facebook"></i></span>
+              </div>
+            </div>
+            <div class="ccc-tag">Lead Generation</div>
+            <div class="ccc-name">FuturLift Marketing</div>
+            <div class="ccc-result-row">
+              <div class="ccc-big-num">500+</div>
+              <div class="ccc-big-label">Qualified Leads Generated</div>
+            </div>
+            <p class="ccc-story">Built a full-funnel content system targeting healthcare decision-makers. Multi-channel distribution drove consistent qualified lead flow month over month.</p>
+            <div class="ccc-metrics">
+              <span>500+ Leads</span>
+              <span>Healthcare Niche</span>
+              <span>Multi-Channel</span>
+            </div>
+            <a href="cases-v2.html#cs5" class="ccc-link">View Case Study <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- CARD 6 — Junaid Kalia -->
+          <div class="ccc-card">
+            <div class="ccc-logo-row">
+              <img src="https://cdn.brandfetch.io/savelife.ai/w/200/h/80/logo" alt="SaveLife.AI"
+                   class="ccc-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <span class="ccc-logo-text" style="display:none;">SAVELIFE.AI</span>
+              <div class="ccc-platforms">
+                <span class="cp cp-linkedin"><i class="fa-brands fa-linkedin"></i></span>
+              </div>
+            </div>
+            <div class="ccc-tag">LinkedIn Growth</div>
+            <div class="ccc-name">Junaid Kalia MD</div>
+            <div class="ccc-result-row">
+              <div class="ccc-big-num">10x</div>
+              <div class="ccc-big-label">Profile Visit Growth</div>
+            </div>
+            <p class="ccc-story">From zero LinkedIn presence to healthcare AI authority in 60 days. Right people, right message, right timing. Investor conversations followed naturally.</p>
+            <div class="ccc-quote">"The right people in healthcare AI started paying attention." — Junaid Kalia MD</div>
+            <a href="cases-v2.html#cs6" class="ccc-link">View Case Study <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- CARD 7 — BA Podcast Guys -->
+          <div class="ccc-card">
+            <div class="ccc-logo-row">
+              <img src="https://pbcdn1.podbean.com/imglogo/image-logo/18003684/reduceBestAdvicePodcastguys_mkpzb4.jpg"
+                   alt="BA Podcast Guys" class="ccc-logo ccc-logo-sq"
+                   onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <span class="ccc-logo-text" style="display:none;">BA PODCAST GUYS</span>
+              <div class="ccc-platforms">
+                <span class="cp cp-youtube"><i class="fa-brands fa-youtube"></i></span>
+                <span class="cp cp-spotify"><i class="fa-brands fa-spotify"></i></span>
+              </div>
+            </div>
+            <div class="ccc-tag">Podcast Growth</div>
+            <div class="ccc-name">BA Podcast Guys</div>
+            <div class="ccc-result-row">
+              <div class="ccc-big-num">3x</div>
+              <div class="ccc-big-label">Listener Growth in 90 Days</div>
+            </div>
+            <p class="ccc-story">Fixed the distribution problem that was keeping great content invisible. Full repurposing system across YouTube and Spotify drove listener growth unlike anything before.</p>
+            <div class="ccc-metrics">
+              <span>3x Listeners</span>
+              <span>YouTube Growth</span>
+              <span>90 Days</span>
+            </div>
+            <a href="cases-v2.html#cs7" class="ccc-link">View Case Study <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- CARD 8 — IP Burger -->
+          <div class="ccc-card">
+            <div class="ccc-logo-row">
+              <img src="https://www.ipburger.com/wp-content/uploads/2021/02/IPBLOGORED-condensed-999.svg"
+                   alt="IP Burger" class="ccc-logo"
+                   onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <span class="ccc-logo-text" style="display:none;">IP BURGER</span>
+              <div class="ccc-platforms">
+                <span class="cp cp-linkedin"><i class="fa-brands fa-linkedin"></i></span>
+                <span class="cp cp-facebook"><i class="fa-brands fa-facebook"></i></span>
+              </div>
+            </div>
+            <div class="ccc-tag">Lead Generation</div>
+            <div class="ccc-name">IP Burger</div>
+            <div class="ccc-result-row">
+              <div class="ccc-big-num">8.3x</div>
+              <div class="ccc-big-label">Return on Ad Spend</div>
+            </div>
+            <p class="ccc-story">Precision targeting and creative testing cut cost per acquisition while scaling reach. Content strategy drove both paid and organic lead volume simultaneously.</p>
+            <div class="ccc-metrics">
+              <span>8.3 ROAS</span>
+              <span>27% Lower CPA</span>
+              <span>Paid + Organic</span>
+            </div>
+            <a href="cases-v2.html#cs8" class="ccc-link">View Case Study <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+        </div>
+      </div>
+      <div class="ccc-dots" id="cccDots">
+        <button class="ccc-dot active" data-idx="0"></button>
+        <button class="ccc-dot" data-idx="1"></button>
+        <button class="ccc-dot" data-idx="2"></button>
+        <button class="ccc-dot" data-idx="3"></button>
+        <button class="ccc-dot" data-idx="4"></button>
+        <button class="ccc-dot" data-idx="5"></button>
+        <button class="ccc-dot" data-idx="6"></button>
+        <button class="ccc-dot" data-idx="7"></button>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="results-cta fade-in">
+        <a href="cases-v2.html" class="btn-ghost btn-cases">View All 8 Case Studies <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HOW WE WORK — THE SYSTEM (PROCESS)
+       ============================================================ -->
+  <section id="process">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="eyebrow">The System</span>
+        <h2>Building Your Growth<br /><span class="red">Engine in 4 Steps</span></h2>
+        <p class="section-sub">Click each step to explore.</p>
+      </div>
+      <div class="process-grid">
+
+        <div class="process-step active" data-step="0">
+          <div class="step-inner">
+            <div class="step-num">01</div>
+            <div class="step-content">
+              <h4>Growth Audit</h4>
+              <p>We map your current content, audience, and business goals to identify the exact gaps in your growth system. You get a clear picture of where you stand and where the real leverage is.</p>
+            </div>
+            <div class="step-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+        </div>
+
+        <div class="process-step" data-step="1">
+          <div class="step-inner">
+            <div class="step-num">02</div>
+            <div class="step-content">
+              <h4>System Design</h4>
+              <p>We design a custom growth architecture built around your specific outcome. Channels, content types, cadence, and conversion flows, all mapped before a single piece of content is created.</p>
+            </div>
+            <div class="step-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+        </div>
+
+        <div class="process-step" data-step="2">
+          <div class="step-inner">
+            <div class="step-num">03</div>
+            <div class="step-content">
+              <h4>Build and Execute</h4>
+              <p>My team executes the full system: production, distribution, and optimization. I directly oversee every deliverable. Nothing ships without my review.</p>
+            </div>
+            <div class="step-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+        </div>
+
+        <div class="process-step" data-step="3">
+          <div class="step-inner">
+            <div class="step-num">04</div>
+            <div class="step-content">
+              <h4>Optimize and Scale</h4>
+              <p>We track what compounds, cut what doesn't, and scale the system as your growth accelerates. Every month, your engine gets sharper.</p>
+            </div>
+            <div class="step-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES — 3 SYSTEMS
+       ============================================================ -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="eyebrow">The Services</span>
+        <h2>Three Systems.<br /><span class="red">One Growth Engine.</span></h2>
+        <p class="section-sub">Every engagement is built around a specific business outcome. Not a content calendar.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card fade-in">
+          <div class="service-num">01</div>
+          <h3>Personal Brand<br />Authority System</h3>
+          <p class="service-tagline">"Become the name people search for."</p>
+          <p class="service-for"><strong>For:</strong> Founders, executives, thought leaders</p>
+          <ul class="service-delivers">
+            <li>LinkedIn authority engine + ghostwriting</li>
+            <li>Newsletter launch and audience growth</li>
+            <li>SEO-optimized long-form content</li>
+            <li>Personal brand positioning strategy</li>
+          </ul>
+          <div class="service-outcome">
+            <span>Outcome</span>
+            Consistent inbound leads and speaking opportunities directly from your personal brand.
+          </div>
+          <button class="btn-service" onclick="openCalendly()">Book a Call <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+
+        <div class="service-card featured fade-in">
+          <div class="service-popular">Most Popular</div>
+          <div class="service-num">02</div>
+          <h3>Podcast-to-Content<br />Growth Engine</h3>
+          <p class="service-tagline">"One episode. Infinite reach."</p>
+          <p class="service-for"><strong>For:</strong> Podcast hosts, media brands, founder-led shows</p>
+          <ul class="service-delivers">
+            <li>Full episode repurposing pipeline</li>
+            <li>Short-form clips for Reels, Shorts, TikTok</li>
+            <li>Show growth strategy and audience building</li>
+            <li>Multi-channel distribution system</li>
+          </ul>
+          <div class="service-outcome">
+            <span>Outcome</span>
+            Your podcast becomes a multi-channel lead machine that compounds week over week.
+          </div>
+          <button class="btn-service" onclick="openCalendly()">Book a Call <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-num">03</div>
+          <h3>Content-to-Revenue<br />System</h3>
+          <p class="service-tagline">"Content that converts, not just performs."</p>
+          <p class="service-for"><strong>For:</strong> DTC brands, startups, scaling companies</p>
+          <ul class="service-delivers">
+            <li>Full-funnel content strategy</li>
+            <li>Social and paid content production</li>
+            <li>Performance analytics and reporting</li>
+            <li>Revenue attribution framework</li>
+          </ul>
+          <div class="service-outcome">
+            <span>Outcome</span>
+            Measurable revenue directly attributed to your content system. No guesswork.
+          </div>
+          <button class="btn-service" onclick="openCalendly()">Book a Call <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS — Carousel
+       ============================================================ -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="eyebrow">Client Words</span>
+        <h2>What They <span class="red">Actually Say</span></h2>
+        <p class="section-sub">Real feedback. Unedited. From real people we have worked with.</p>
+      </div>
+    </div>
+
+    <div class="tc-outer fade-in">
+      <div class="tc-viewport">
+        <div class="tc-track" id="tcTrack">
+
+          <div class="tc-slide">
+            <div class="testi-card">
+              <div class="testi-quote-mark">"</div>
+              <p>I nearly fell off my chair when the engagement numbers started coming in. Posts hitting 100 to 300+ engagements consistently, content that actually sounds like me. That last bit matters more than people think.</p>
+              <div class="testi-author">
+                <div class="testi-initials" style="background: linear-gradient(135deg,#1a73e8,#0d47a1);">DP</div>
+                <div>
+                  <strong>Dan Pontefract</strong>
+                  <span>Bestselling Author &amp; Leadership Strategist</span>
+                </div>
+                <div class="testi-source"><i class="fa-brands fa-linkedin"></i></div>
+              </div>
+            </div>
+            <div class="testi-card">
+              <div class="testi-quote-mark">"</div>
+              <p>I was running a startup and seeing patients. LinkedIn was the last thing on my mind. SubzAli came in, cleaned up my positioning, and built a content system I could actually sustain. The right people in healthcare AI started paying attention.</p>
+              <div class="testi-author">
+                <div class="testi-initials" style="background: linear-gradient(135deg,#cc0000,#7a0000);">JK</div>
+                <div>
+                  <strong>Junaid Kalia MD</strong>
+                  <span>Founder &amp; CEO, SaveLife.AI</span>
+                </div>
+                <div class="testi-source"><i class="fa-brands fa-linkedin"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tc-slide">
+            <div class="testi-card">
+              <div class="testi-quote-mark">"</div>
+              <p>SubzAli turned one recording into a week's worth of content across every platform. Our YouTube went from near-zero to 200K views. The repurposing system he built just keeps compounding. We don't even think about distribution anymore.</p>
+              <div class="testi-author">
+                <div class="testi-initials" style="background: linear-gradient(135deg,#e52d27,#b31217);">DS</div>
+                <div>
+                  <strong>Dmitri Smirnov</strong>
+                  <span>Host, Amazing Marketing Show</span>
+                </div>
+                <div class="testi-source"><i class="fa-brands fa-youtube"></i></div>
+              </div>
+            </div>
+            <div class="testi-card">
+              <div class="testi-quote-mark">"</div>
+              <p>SubzAli turned my content into a two-way dialogue, and that's what built real community. We launched the newsletter too, which I had been putting off for years. Now it is one of my strongest channels. The whole thing felt effortless on my end.</p>
+              <div class="testi-author">
+                <div class="testi-initials" style="background: linear-gradient(135deg,#0f9d58,#0a6e3e);">DC</div>
+                <div>
+                  <strong>Debra Corey</strong>
+                  <span>Global HR Consultant &amp; Author</span>
+                </div>
+                <div class="testi-source"><i class="fa-brands fa-linkedin"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tc-slide">
+            <div class="testi-card">
+              <div class="testi-quote-mark">"</div>
+              <p>We were producing great content that nobody was finding. SubzAli fixed the distribution problem completely. Listener growth in the first 90 days was unlike anything we had done on our own. He understood the podcast space from day one.</p>
+              <div class="testi-author">
+                <div class="testi-initials" style="background: linear-gradient(135deg,#7b2d9e,#4a1070);">BA</div>
+                <div>
+                  <strong>BA Podcast Guys</strong>
+                  <span>Business &amp; Entrepreneurship Podcast</span>
+                </div>
+                <div class="testi-source"><i class="fa-brands fa-spotify"></i></div>
+              </div>
+            </div>
+            <div class="testi-card">
+              <div class="testi-quote-mark">"</div>
+              <p>SubzAli did the audit, rebuilt the profile, found the content voice, and suddenly the right people started showing up. Founders, CMOs, GTM leaders. The positioning shift was immediate and the engagement followed fast.</p>
+              <div class="testi-author">
+                <div class="testi-initials" style="background: linear-gradient(135deg,#e65c00,#a03d00);">JC</div>
+                <div>
+                  <strong>Jacqueline Kurdziel</strong>
+                  <span>GTM Strategy Consultant</span>
+                </div>
+                <div class="testi-source"><i class="fa-brands fa-linkedin"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tc-slide">
+            <div class="testi-card">
+              <div class="testi-quote-mark">"</div>
+              <p>A 19% engagement rate on LinkedIn is basically unheard of. SubzAli built the system, found my voice as an AI founder, and made sure every post landed with the right audience. The inbound from LinkedIn alone has been worth every bit of it.</p>
+              <div class="testi-author">
+                <div class="testi-initials" style="background: linear-gradient(135deg,#0077b5,#004d77);">EK</div>
+                <div>
+                  <strong>Eugene Kadzin</strong>
+                  <span>CEO, 1Prompt.com</span>
+                </div>
+                <div class="testi-source"><i class="fa-brands fa-linkedin"></i></div>
+              </div>
+            </div>
+            <div class="testi-card">
+              <div class="testi-quote-mark">"</div>
+              <p>We went from struggling to crack 5K views on Reels to consistently hitting six and seven figures in plays. The hook-first system SubzAli built didn't just grow our numbers, it changed how our whole team thinks about content. That's the real win.</p>
+              <div class="testi-author">
+                <div class="testi-initials" style="background: linear-gradient(135deg,#333,#111);">SL</div>
+                <div>
+                  <strong>Safe Life Defense</strong>
+                  <span>Body Armor &amp; Personal Protection Brand</span>
+                </div>
+                <div class="testi-source"><i class="fa-brands fa-instagram"></i></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="tc-controls">
+        <button class="tc-arrow tc-prev" id="tcPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="tc-dots" id="tcDots">
+          <button class="tc-dot active" data-idx="0"></button>
+          <button class="tc-dot" data-idx="1"></button>
+          <button class="tc-dot" data-idx="2"></button>
+          <button class="tc-dot" data-idx="3"></button>
+        </div>
+        <button class="tc-arrow tc-next" id="tcNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WHO THIS IS FOR
+       ============================================================ -->
+  <section id="for-who">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="eyebrow">Positioning</span>
+        <h2>Who This Is <span class="red">Built For</span></h2>
+        <p class="section-sub">We work with a specific type of client. Here's how to know if that's you.</p>
+      </div>
+      <div class="for-grid">
+        <div class="for-col yes-col fade-in">
+          <div class="for-col-header">
+            <i class="fa-solid fa-check"></i> This Is For You If
+          </div>
+          <ul>
+            <li>You're a founder scaling to 7 to 8 figures who knows content is your leverage point but has no system in place</li>
+            <li>You're a personal brand or executive who wants to build real authority, not just a following</li>
+            <li>You run a podcast and want it to become a genuine lead engine, not just a show</li>
+            <li>You're a DTC brand or startup ready to treat content as a core business function</li>
+            <li>You want a growth partner who builds systems, not a vendor who fills calendars</li>
+          </ul>
+        </div>
+        <div class="for-col no-col fade-in">
+          <div class="for-col-header">
+            <i class="fa-solid fa-xmark"></i> This Is NOT For You If
+          </div>
+          <ul>
+            <li>You're looking to "post more content" without a clear strategy or measurable outcome</li>
+            <li>You want cheap execution without any strategic input or direction</li>
+            <li>You're not ready to commit to content as a long-term compounding asset</li>
+            <li>You want a vendor who disappears after onboarding and sends monthly reports</li>
+            <li>You're looking for social media management, not a growth system</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FAQ
+       ============================================================ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="eyebrow">Common Questions</span>
+        <h2>Everything You Need<br /><span class="red">To Know</span></h2>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q">How is SAF.Solutions different from a marketing agency? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-a"><p>Most agencies sell you a service. We build you a system. The difference is compounding: a system gets smarter and more effective over time. You also work directly with SubzAli, not an account manager who joined six months ago.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">What results can I realistically expect? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-a"><p>That depends on your starting point and the system we build. On average, our clients see measurable engagement and lead movement within 60 to 90 days. Long-term, the system compounds. We'll set clear benchmarks on our first call.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">Do you work with small teams or solo founders? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-a"><p>Yes. Some of our best-performing engagements are with solo founders. If you have a clear vision and a willingness to invest in your growth system, we can make it work. Our systems are designed to complement small teams, not replace them.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">How personally involved is SubzAli? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-a"><p>Directly involved at every stage. Strategy is always his. He reviews every deliverable, leads every client call, and stays on top of what's working and what needs to shift. The team handles execution. He handles decisions.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">What does onboarding look like? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-a"><p>We start with a Growth Audit call. We go deep on your business, audience, goals, and current content. From there we design your system blueprint and agree on scope before any work begins. Most clients are fully onboarded within 7 to 10 days of signing.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">What's the minimum commitment? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-a"><p>We work on a 3-month minimum. Growth systems don't show their full power in 30 days. We're not interested in starting something we can't finish properly. After 3 months, most clients extend because the system is already compounding.</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FINAL CTA — Book Your Growth Call
+       ============================================================ -->
+  <section id="cta">
+    <div class="container">
+      <div class="cta-inner fade-in">
+        <span class="eyebrow">Book Your Growth Call</span>
+        <h2>Ready to Build Something<br /><span class="red">That Compounds?</span></h2>
+        <p>Book a 30-minute Growth Call. We'll map out your exact system, identify where you're leaving growth on the table, and show you what's possible.</p>
+        <p class="cta-note">No pitch deck. No sales pressure. Just clarity.</p>
+        <button class="btn-primary btn-large" onclick="openCalendly()">Book a Growth Call <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <div class="footer-logo">SAF<span>.</span></div>
+          <p>Growth Operator. Not an Agency.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#results">Results</a>
+          <a href="#process">System</a>
+          <a href="#services">Services</a>
+          <a href="#faq">FAQ</a>
+          <a href="cases-v2.html">Case Studies</a>
+        </div>
+        <div class="footer-right">
+          <div class="footer-socials">
+            <a href="https://linkedin.com/in/sunny-fadwani" target="_blank" rel="noopener" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+          <p class="footer-copy">&copy; 2025 SAF.Solutions. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+  <script src="script-v2.js"></script>
+</body>
+</html>
